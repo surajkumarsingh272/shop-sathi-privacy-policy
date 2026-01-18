@@ -138,9 +138,12 @@ Changes become effective immediately after being posted.
 
 If you have any questions or concerns regarding this Privacy Policy, please contact us:
 
-App Name: Shop Sathi
-Company: Edugaon Technology Pvt Ltd
-Contact Person: Suraj Kumar Singh
-Email: surajkumar.dev47@gmail.com
+App Name: Shop Sathi  
+
+Company: Edugaon Technology Pvt Ltd  
+
+Contact Person: Suraj Kumar Singh  
+
+Email: surajkumar.dev47@gmail.com  
 
 Phone: +91 9264104704
