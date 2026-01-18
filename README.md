@@ -1,0 +1,1 @@
+# shop-sathi-privacy-policy
